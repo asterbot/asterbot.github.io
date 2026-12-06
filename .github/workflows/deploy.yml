@@ -29,8 +29,16 @@ jobs:
 
       - run: npm ci
 
+      - name: Configure git identity
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
       - name: Build and deploy
         env:
           # CRA treats warnings as errors when CI=true; keep behavior same as local
           CI: false
-        run: npm run deploy -- -u "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        # gh-pages clones into its own cache dir, which doesn't inherit
+        # actions/checkout's credentials, so pass an authenticated URL.
+        run: npm run deploy -- -r "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git"
