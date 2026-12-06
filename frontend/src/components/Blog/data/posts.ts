@@ -22,6 +22,7 @@ const posts: Post[] = [
   { id: 'undertale', title: "My thoughts on Undertale", branch: "games"},
   { id: 'working_at_ford', title: "Working at Ford", branch: 'co-op'},
   { id: 'fork_bomb', title: "Fork Bombs", branch: 'cs-stuff' },
+  { id: 'splitwise', title: "Splitting is hard!", branch: "cs-stuff"},
   { id: 'isa', title: 'Teaching at a University!', branch: 'co-op' },
   { id: 'sleep_sort', title: 'Sleep Sort', branch: 'cs-stuff'},
   { id: 'initial_commit', title: 'Initial Commit', branch: 'main' },
