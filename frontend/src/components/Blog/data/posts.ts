@@ -13,9 +13,7 @@ export interface Post {
  * post needs is its markdown at public/blogfiles/<id>/index.md.
  */
 const posts: Post[] = [
-  { id: 'startup_culture', title: "How I find working at a startup", branch: "co-op"},
   { id: 'motive', title: "Embedded software is cool!", branch: "co-op"},
-  { id: 'sf', title: "Living in SF!", branch: "main"},
   { id: 'ai_thoughts', title: "My thoughts on AI", branch: "main"},
   { id: 'celeste', title: "Climbing mount celeste!", branch: "games"},
   { id: 'cool_graphics', title: "Graphics is cool!", branch: 'cs-stuff'},
@@ -23,6 +21,8 @@ const posts: Post[] = [
   { id: 'working_at_ford', title: "Working at Ford", branch: 'co-op'},
   { id: 'fork_bomb', title: "Fork Bombs", branch: 'cs-stuff' },
   { id: 'splitwise', title: "Splitting is hard!", branch: "cs-stuff"},
+  { id: 'sf', title: "Living in SF!", branch: "main"},
+  { id: 'startup_culture', title: "How I found working at a startup", branch: "co-op"},
   { id: 'isa', title: 'Teaching at a University!', branch: 'co-op' },
   { id: 'sleep_sort', title: 'Sleep Sort', branch: 'cs-stuff'},
   { id: 'initial_commit', title: 'Initial Commit', branch: 'main' },
